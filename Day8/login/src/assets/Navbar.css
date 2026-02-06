@@ -1,0 +1,55 @@
+.head{
+    display: flex;
+    flex-direction: row;
+    background-color: orange;
+    color: rgb(12, 12, 12);
+    height: 50%;
+    width: 100%;
+    align-items: center;
+    font-size: 160%;
+    font-style: inherit;
+}
+
+.maindiv{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    
+}
+
+.form{
+    display: flex;
+    flex-direction:row;
+    align-items: end;
+    justify-content: start;
+    margin-left: 100vh;
+    gap: 30px;
+    font-size: 250%;
+
+
+    
+    
+}
+.form :hover{
+    box-shadow: 5px 5px black;
+}
+.login{
+    display: flex;
+    box-shadow: 10vh;
+    background-color: green;
+    font-size: 200%;
+    font-size: 50%;
+    
+}
+.image-style{
+    height: 10%;
+    width: 20%;
+}
+.home{
+    display: flex;
+    box-shadow: 10vh;
+    background-color: white;
+    font-size: 200%;
+    font-size: 50%;
+    box-shadow: 10vh
+}

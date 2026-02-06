@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+    <script>
+        function add(a,b,fun){
+            console.log("Addition of two number is :",a+b);
+            fun(5,6,mul)
+        }
+        function sub(a,b,fun){
+            console.log("sub calling.....",a-b);
+            fun(5,5)
+        }
+        function mul(a,b){
+            console.log("multiplication is",a*b)
+        }
+        add(2,3,sub)
+        
+    </script>
+</body>
+</html>

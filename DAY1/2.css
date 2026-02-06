@@ -1,0 +1,36 @@
+.grandparent{
+    display: flex;
+    flex-direction: r;
+    justify-content: center;
+    align-items:start;
+    height: 100vh;
+    gap: 5vh;
+}
+.box1{
+    height: 220px;
+    width: 300px;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+.box1{
+    height: 220px;
+    width: 290px;
+    border: 2px solid black;
+    border-radius: 10px;
+    
+}
+.box1{
+    height: 220px;
+    width: 300px;
+    border: 2px solid black;
+    border-radius: 10px
+}
+.style{
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+    height: 100vh;
+}
+
+}

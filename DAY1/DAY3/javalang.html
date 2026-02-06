@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .p-style{
+            color: rgb(3, 12, 20);
+        }
+    </style>
+</head>
+<body>
+    <div id="main-parent">
+    </div>
+    <script>
+    let maindiv=document.getElementById("main-parent");
+    console.log(maindiv);
+    let h1tag=document.createElement("h1");
+    h1tag.textContent="hello world !";
+
+    maindiv.appendChild(h1tag);
+
+    let buttontag=document.createElement("button");
+    buttontag.textContent="submit";
+    maindiv.appendChild(buttontag)
+
+    let paratag=document.createElement("p");
+    paratag.textContent="hello.how are you chaitra";
+    paratag.style.backgroundColor="orange"
+
+    paratag.classList.add("p-style")
+    maindiv.appendChild(paratag);
+    </script>
+</body>
+</html>

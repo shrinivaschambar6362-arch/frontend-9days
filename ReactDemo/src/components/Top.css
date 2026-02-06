@@ -1,0 +1,10 @@
+.form{
+ display: flex;
+ flex-direction: row;
+ font-size: 200vh;
+ justify-content: center;
+ align-items: end;
+ font-style: italic;
+}
+
+
